@@ -89,7 +89,7 @@ window.GANITH_EVENTS = [
     day: "Day 1 • Dec 17",
     dayNumber: 1,
     time: "11:00 AM - 4:00 PM",
-    venue: "Old Canteen",
+    venue: "To Be Announced",
     participation: "Team (3–4 participants)",
     participationType: "Team",
     teamSize: "3–4 participants",
@@ -104,7 +104,7 @@ window.GANITH_EVENTS = [
     image: "assets/images/event_treasure.jpg",
     description: "A thrilling campus exploration challenge where teams follow clues, solve mathematical puzzles and uncover hidden connections. Participants must use logical reasoning, observation, mathematical thinking and teamwork to progress through the challenge.",
     detailedRules: [
-      "Entry fee: ₹200 per team for teams of 3 to 4 participants (reporting at Old Canteen).",
+      "Entry fee: ₹200 per team for teams of 3 to 4 participants.",
       "Clues are spread across designated zones at the PCACS Campus.",
       "Each clue unlocks a mathematical cipher leading to the next coordinate waypoint.",
       "Any tampering with campus fixtures or unauthorized assistance results in immediate disqualification.",
@@ -163,7 +163,7 @@ window.GANITH_EVENTS = [
     day: "Day 2 • Dec 18",
     dayNumber: 2,
     time: "11:00 AM onwards",
-    venue: "Lab 6",
+    venue: "To Be Announced",
     participation: "Individual (Swiss Blitz)",
     participationType: "Individual",
     teamSize: "1 participant",
@@ -180,7 +180,7 @@ window.GANITH_EVENTS = [
     image: "assets/images/event_chess.jpg",
     description: "A competitive chess arena where players face strategic challenges in a fast-paced blitz format. Participants must demonstrate tactical awareness, strategic planning, concentration and decision-making.",
     detailedRules: [
-      "Format: FIDE-compliant Swiss System blitz tournament (Entry fee: ₹50 per person) at Lab 6.",
+      "Format: FIDE-compliant Swiss System blitz tournament (Entry fee: ₹50 per person).",
       "Time Control: 3 minutes + 2 seconds Fischer increment per move.",
       "1st Prize winner claims ₹1,000 cash award and Grandmaster Arena honors.",
       "Standard FIDE tie-break systems (Buchholz & Sonneborn-Berger) apply.",
@@ -275,7 +275,7 @@ window.GANITH_EVENTS = [
     day: "Day 2 • Dec 18",
     dayNumber: 2,
     time: "11:00 AM - 4:00 PM",
-    venue: "Old Canteen",
+    venue: "To Be Announced",
     participation: "Individual",
     participationType: "Individual",
     teamSize: "1 participant",
@@ -288,9 +288,9 @@ window.GANITH_EVENTS = [
     badgeColor: "var(--color-gold)",
     accentGlow: "rgba(245, 158, 11, 0.4)",
     image: "assets/images/event_spin.jpg",
-    description: "An exhilarating interactive game combining mathematical probability, rapid mental challenges, and instant fortunes! Spin the grand Elementals Wheel at Old Canteen, unlock multiplier categories, solve the mystery equation, and compete for top cash prizes.",
+    description: "An exhilarating interactive game combining mathematical probability, rapid mental challenges, and instant fortunes! Spin the grand Elementals Wheel, unlock multiplier categories, solve the mystery equation, and compete for top cash prizes.",
     detailedRules: [
-      "Open to all registered individual festival participants (Entry fee: ₹50) at Old Canteen.",
+      "Open to all registered individual festival participants (Entry fee: ₹50).",
       "Each player gets a spin on the calibrated 8-segment Elementals wheel of fortune.",
       "Landing on a sector reveals a rapid mathematical riddle, logic teaser, or jackpot multiplier.",
       "Solve the puzzle within 60 seconds to claim points and advance.",
@@ -308,14 +308,14 @@ window.GANITH_EVENTS = [
 window.GANITH_SCHEDULE = {
   day1: [
     { time: "11:00 AM - 12:00 PM", title: "Inauguration & Orientation", venue: "Auditorium", element: "akash", id: "inauguration", desc: "Ceremonial launch of GANITH 2026, dignitary address & The Elementals unveiling." },
-    { time: "11:00 AM - 4:00 PM", title: "Elementals Treasure Hunt", venue: "Old Canteen", element: "earth", id: "treasure-hunt", desc: "Campus exploration and multi-dimensional cryptographic hunt." },
+    { time: "11:00 AM - 4:00 PM", title: "Elementals Treasure Hunt", venue: "To Be Announced", element: "earth", id: "treasure-hunt", desc: "Campus exploration and multi-dimensional cryptographic hunt." },
     { time: "12:00 PM - 2:00 PM", title: "Seminar on Capital Markets", venue: "Auditorium", element: "akash", id: "national-seminar", desc: "Speaker Ashwin Ambalathara: 'From Trading Screens to Surveillance Systems'." }
   ],
   day2: [
-    { time: "11:00 AM onwards", title: "Chess Tournament", venue: "Lab 6", element: "earth", id: "chess-arena", desc: "Swiss Blitz championship (3m + 2s Fischer increment)." },
+    { time: "11:00 AM onwards", title: "Chess Tournament", venue: "To Be Announced", element: "earth", id: "chess-arena", desc: "Swiss Blitz championship (3m + 2s Fischer increment)." },
     { time: "11:00 AM - 4:00 PM", title: "MathSprint – Think or Sink", venue: "To Be Announced", element: "agni", id: "maths-sprint", desc: "Rapid-fire mathematical problem-solving under extreme time pressure." },
     { time: "11:00 AM - 4:00 PM", title: "Escape the Matrix", venue: "Class Room", element: "akash", id: "escape-matrix", desc: "45-minute futuristic logic escape-room challenge." },
-    { time: "11:00 AM - 4:00 PM", title: "Spin & Win", venue: "Old Canteen", element: "vayu", id: "spin-the-wheel", desc: "Interactive probability challenge, instant fortune wheel, and top cash rewards." },
+    { time: "11:00 AM - 4:00 PM", title: "Spin & Win", venue: "To Be Announced", element: "vayu", id: "spin-the-wheel", desc: "Interactive probability challenge, instant fortune wheel, and top cash rewards." },
     { time: "4:00 PM onwards", title: "Stumble Guys", venue: "Online", element: "agni", id: "stumble-guys", desc: "High-energy online obstacle knockout tournament." }
   ]
 };
