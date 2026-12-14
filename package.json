@@ -1,0 +1,16 @@
+{
+  "name": "ganith-2026-panchtatva",
+  "version": "1.0.0",
+  "description": "GANITH 2026 – Panchtatva: The Cosmic Synthesis | Official Festival Website by MSA, PCACS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "gsap": "^3.12.5",
+    "three": "^0.170.0"
+  }
+}
+

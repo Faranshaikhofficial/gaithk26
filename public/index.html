@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GANITH 2026 – The Elementals: The Cosmic Synthesis | MSA, PCACS</title>
+  <meta name="description"
+    content="Official website for GANITH 2026 – The Elementals: The Cosmic Synthesis. Organized by the Mathematics and Statistics Association (MSA), Pillai College of Arts, Commerce and Science (PCACS), New Panvel.">
+
+  <!-- Premium Fonts: Cinzel (Metallic Serif), Cormorant Garamond (Cosmic Italic), Outfit (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Importmap for Three.js ES Modules -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three.module.min.js",
+      "three/addons/": "/vendor/three/addons/"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- =========================================================================
+       GLOBAL BACKGROUND: Master Cosmic Synthesis Backdrop + 3D WebGL Canvas
+       ========================================================================= -->
+  <div id="cosmic-bg-layer" aria-hidden="true"></div>
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- =========================================================================
+       SITE CONTENT LAYER
+       ========================================================================= -->
+  <div class="app-container">
+
+    <!-- Top Navigation Bar -->
+    <header class="site-nav" id="navbar">
+      <div class="container nav-inner">
+        <a href="#hero" class="brand-link" aria-label="GANITH 2026 The Elementals Home">
+          <img src="assets/images/msa_logo.jpg" alt="MSA PCACS Logo" class="brand-logo-img">
+          <img src="assets/images/ganith_logo.webp" alt="GANITH 2K26 Logo" class="brand-ganith-logo-img">
+          <div class="brand-text-col">
+            <span class="brand-title-gold">GANITH 2026</span>
+            <span class="brand-panchtatva-sub">THE ELEMENTALS</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#panchtatva" class="nav-link">The Elementals</a></li>
+          <li><a href="#schedule" class="nav-link">Schedule</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#stats" class="nav-link">Stats</a></li>
+          <li><a href="#events" class="nav-link">Events</a></li>
+          <li><a href="#venue" class="nav-link">Venue</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-right-actions">
+          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. HERO SECTION (Panel 1 Exact Match) -->
+      <section class="section hero-section" id="hero">
+        <div class="container hero-container">
+          <div class="hero-center-box">
+
+            <!-- Metallic Silver Headline -->
+            <h1 class="hero-silver-title">GANITH 2026</h1>
+
+            <!-- Golden Theme Subtitle with Flanking Rules -->
+            <div class="hero-panchtatva-row">
+              <span class="gold-line"></span>
+              <span class="panchtatva-gold-text">THE ELEMENTALS</span>
+              <span class="gold-line"></span>
+            </div>
+
+            <!-- Cosmic Synthesis Serif Italic -->
+            <div class="hero-cosmic-subtitle">The Cosmic Synthesis</div>
+
+            <!-- Association Byline -->
+            <p class="hero-byline">
+              A Mathematics &amp; Technology Fest by MSA, PCACS
+            </p>
+
+            <!-- Hero Action Button -->
+            <div class="hero-buttons-row">
+              <a href="#events" class="btn-hero-gold">
+                <span>Explore 8 Grand Events</span>
+                <span class="btn-icon">↓</span>
+              </a>
+            </div>
+
+            <!-- Animated Mouse Scroll Indicator -->
+            <div class="hero-scroll-cue" id="heroScrollCue">
+              <div class="mouse-cue">
+                <div class="mouse-wheel-dot"></div>
+              </div>
+              <span class="mouse-label">Scroll to Explore</span>
+              <span class="mouse-arrow">↓</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Subtle Flowing Water-Wave Reveal Transition -->
+        <div class="hero-wave-reveal" aria-hidden="true">
+          <svg class="hero-wave-svg" viewBox="0 0 1440 90" preserveAspectRatio="none">
+            <path class="wave-path-back" d="M0,45 C320,80 640,10 960,50 C1200,75 1360,25 1440,45 L1440,90 L0,90 Z"
+              fill="rgba(6, 12, 30, 0.45)"></path>
+            <path class="wave-path-front" d="M0,55 C360,20 720,75 1080,35 C1260,15 1380,50 1440,55 L1440,90 L0,90 Z"
+              fill="rgba(4, 7, 18, 0.95)"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- 2. THE FIVE ELEMENTS — PANCHTATVA SECTION (SECTION 1) -->
+      <section class="section panchtatva-section" id="panchtatva">
+        <!-- Cosmic Canvas Backdrop isolated strictly to this section -->
+        <div class="panchtatva-cosmic-backdrop" aria-hidden="true">
+          <canvas id="panchtatva-stars-canvas"></canvas>
+          <div class="panchtatva-ambient-glow"></div>
+        </div>
+
+        <div class="container panchtatva-content-wrap">
+          <div class="panchtatva-header-center">
+            <span class="section-tag-gold">Cosmic Synthesis</span>
+            <h2 class="panchtatva-main-title">THE ELEMENTALS — THE FIVE FORCES</h2>
+            <p class="panchtatva-sub-quote">"Five forces. One universe. The foundation of everything."</p>
+          </div>
+
+          <!-- Seamless Continuous Right-To-Left Infinite Marquee -->
+          <div class="panchtatva-marquee-viewport" id="panchtatvaMarqueeViewport">
+            <div class="panchtatva-marquee-track" id="panchtatvaMarqueeTrack">
+
+              <!-- SET 1: FIVE ELEMENTS -->
+              <!-- 1. Space (Akash) -->
+              <div class="panchtatva-card" data-element="akash" tabindex="0" role="button"
+                aria-label="Explore Space (Akash) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/space_element.jpg" alt="Space Akash Cosmic Void" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo akash"></div>
+                  <span class="p-card-badge">SPACE • AKASH</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Space</h3>
+                    <span class="p-card-sanskrit">आकाश</span>
+                  </div>
+                  <p class="p-card-desc">The infinite cosmic void holding stars, galaxies, and celestial orbits in
+                    gravitational harmony.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Air (Vayu) -->
+              <div class="panchtatva-card" data-element="vayu" tabindex="0" role="button"
+                aria-label="Explore Air (Vayu) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/air_element.jpg" alt="Air Vayu Flowing Atmosphere" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo vayu"></div>
+                  <span class="p-card-badge">AIR • VAYU</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Air</h3>
+                    <span class="p-card-sanskrit">वायु</span>
+                  </div>
+                  <p class="p-card-desc">The unseen breath of vitality, aerodynamic turbulence, and vital cosmic prana.
+                  </p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. Fire (Agni) -->
+              <div class="panchtatva-card" data-element="agni" tabindex="0" role="button"
+                aria-label="Explore Fire (Agni) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/fire_element.jpg" alt="Fire Agni Primordial Flames" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo agni"></div>
+                  <span class="p-card-badge">FIRE • AGNI</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Fire</h3>
+                    <span class="p-card-sanskrit">अग्नि</span>
+                  </div>
+                  <p class="p-card-desc">The primordial energy of transformation, illumination, intellectual spark, and
+                    thermal radiance.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Water (Jal) -->
+              <div class="panchtatva-card" data-element="jal" tabindex="0" role="button"
+                aria-label="Explore Water (Jal) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/water_element.jpg" alt="Water Jal Oceanic Wave" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo jal"></div>
+                  <span class="p-card-badge">WATER • JAL</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Water</h3>
+                    <span class="p-card-sanskrit">जल</span>
+                  </div>
+                  <p class="p-card-desc">The fluid stream of adaptation, cohesion, perpetual renewal, and profound ocean
+                    depth.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. Earth (Prithvi) -->
+              <div class="panchtatva-card" data-element="prithvi" tabindex="0" role="button"
+                aria-label="Explore Earth (Prithvi) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/earth_element.jpg" alt="Earth Prithvi Terrestrial Sphere" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo prithvi"></div>
+                  <span class="p-card-badge">EARTH • PRITHVI</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Earth</h3>
+                    <span class="p-card-sanskrit">पृथ्वी</span>
+                  </div>
+                  <p class="p-card-desc">The grounded foundation of stability, physical manifestation, organic life, and
+                    geometric order.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SET 2: DUPLICATE FOR SEAMLESS INFINITE LOOP -->
+              <!-- 1. Space (Akash) -->
+              <div class="panchtatva-card" data-element="akash" tabindex="0" role="button"
+                aria-label="Explore Space (Akash) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/space_element.jpg" alt="Space Akash Cosmic Void" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo akash"></div>
+                  <span class="p-card-badge">SPACE • AKASH</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Space</h3>
+                    <span class="p-card-sanskrit">आकाश</span>
+                  </div>
+                  <p class="p-card-desc">The infinite cosmic void holding stars, galaxies, and celestial orbits in
+                    gravitational harmony.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Air (Vayu) -->
+              <div class="panchtatva-card" data-element="vayu" tabindex="0" role="button"
+                aria-label="Explore Air (Vayu) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/air_element.jpg" alt="Air Vayu Flowing Atmosphere" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo vayu"></div>
+                  <span class="p-card-badge">AIR • VAYU</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Air</h3>
+                    <span class="p-card-sanskrit">वायु</span>
+                  </div>
+                  <p class="p-card-desc">The unseen breath of vitality, aerodynamic turbulence, and vital cosmic prana.
+                  </p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. Fire (Agni) -->
+              <div class="panchtatva-card" data-element="agni" tabindex="0" role="button"
+                aria-label="Explore Fire (Agni) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/fire_element.jpg" alt="Fire Agni Primordial Flames" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo agni"></div>
+                  <span class="p-card-badge">FIRE • AGNI</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Fire</h3>
+                    <span class="p-card-sanskrit">अग्नि</span>
+                  </div>
+                  <p class="p-card-desc">The primordial energy of transformation, illumination, intellectual spark, and
+                    thermal radiance.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Water (Jal) -->
+              <div class="panchtatva-card" data-element="jal" tabindex="0" role="button"
+                aria-label="Explore Water (Jal) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/water_element.jpg" alt="Water Jal Oceanic Wave" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo jal"></div>
+                  <span class="p-card-badge">WATER • JAL</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Water</h3>
+                    <span class="p-card-sanskrit">जल</span>
+                  </div>
+                  <p class="p-card-desc">The fluid stream of adaptation, cohesion, perpetual renewal, and profound ocean
+                    depth.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. Earth (Prithvi) -->
+              <div class="panchtatva-card" data-element="prithvi" tabindex="0" role="button"
+                aria-label="Explore Earth (Prithvi) in 3D">
+                <div class="p-card-media-wrap">
+                  <img src="assets/images/earth_element.jpg" alt="Earth Prithvi Terrestrial Sphere" class="p-card-img"
+                    loading="lazy">
+                  <div class="p-card-glow-halo prithvi"></div>
+                  <span class="p-card-badge">EARTH • PRITHVI</span>
+                </div>
+                <div class="p-card-body">
+                  <div class="p-card-title-row">
+                    <h3 class="p-card-title">Earth</h3>
+                    <span class="p-card-sanskrit">पृथ्वी</span>
+                  </div>
+                  <p class="p-card-desc">The grounded foundation of stability, physical manifestation, organic life, and
+                    geometric order.</p>
+                  <div class="p-card-cta">
+                    <span>Experience 3D</span>
+                    <span class="cta-arrow">↗</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. THE GRAND SCHEDULE — HORIZONTAL TIMELINE (SECTION 3) -->
+      <section class="section schedule-section" id="schedule">
+        <div class="container">
+          <div class="schedule-top-row">
+            <div class="schedule-heading-col">
+              <span class="section-tag-gold">Festival Itinerary</span>
+              <h2 class="schedule-title-large">THE GRAND SCHEDULE</h2>
+              <p class="schedule-subtitle-text">Explore the journey of GANITH 2026.</p>
+            </div>
+            <div class="schedule-day-toggle-pill">
+              <button class="day-pill-btn active" id="btnDay1" data-day="day1">Day 1 (Dec 17)</button>
+              <button class="day-pill-btn" id="btnDay2" data-day="day2">Day 2 (Dec 18)</button>
+            </div>
+          </div>
+
+          <!-- Horizontal Timeline Track -->
+          <div class="schedule-track-container">
+            <button class="track-nav-btn prev" id="trackPrevBtn" aria-label="Previous timeline item">‹</button>
+            <div class="schedule-track-wrapper">
+              <!-- Horizontal Golden Connector Line with Glowing Dots -->
+              <div class="timeline-connector-bar" id="timelineConnectorBar">
+                <div class="timeline-connector-line"></div>
+                <div class="timeline-connector-dots" id="timelineConnectorDots">
+                  <!-- Generated via JS -->
+                </div>
+              </div>
+              <div class="timeline-horizontal-scroll" id="timelineList">
+                <!-- Rendered via JS -->
+              </div>
+            </div>
+            <button class="track-nav-btn next" id="trackNextBtn" aria-label="Next timeline item">›</button>
+          </div>
+
+          <!-- Track Pagination Indicator -->
+          <div class="track-dots-bar" id="trackDotsBar">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT SECTION -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="about-content-wrap">
+            <span class="section-tag-gold">Our Philosophy</span>
+            <h2 class="about-title-large">
+              About <span class="gold-highlight">GANITH</span>
+            </h2>
+            <p class="about-lead">
+              GANITH is the annual fest by the Mathematics and Statistics Association (MSA) of Pillai College of Arts,
+              Commerce and Science (PCACS), New Panvel.
+            </p>
+            <p class="about-subtext">
+              A celebration of ideas, innovation and intellectual spirit, where mathematics meets imagination.
+            </p>
+            <div class="about-btn-wrap">
+              <a href="#events" class="btn-learn-more">
+                <span>Explore 8 Grand Events</span>
+                <span>↓</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. STATISTICS SECTION (Dot Tile Style) -->
+      <section class="section stats-section" id="stats">
+        <div class="container">
+          <div class="stats-header-center">
+            <span class="section-tag-gold">Festival Dimension</span>
+            <h2 class="stats-main-heading">GANITH in <span class="gold-highlight">Numbers</span></h2>
+            <p class="stats-sub-heading">A convergence of mathematics, logic, and competitive excellence</p>
+          </div>
+
+          <!-- Dot-Tile Inspired Grid -->
+          <div class="stats-dot-tiles-grid" id="statsGrid">
+            <div class="stat-dot-tile">
+              <div class="tile-dot-pip"></div>
+              <div class="tile-number-row">
+                <span class="tile-value" data-target="8">0</span>
+              </div>
+              <div class="tile-label">Grand Events</div>
+              <p class="tile-desc">Competitive championships, mental blitz, &amp; keynote seminars</p>
+            </div>
+
+            <div class="stat-dot-tile">
+              <div class="tile-dot-pip"></div>
+              <div class="tile-number-row">
+                <span class="tile-value" data-target="5">0</span>
+              </div>
+              <div class="tile-label">The Elementals</div>
+              <p class="tile-desc">Agni, Jal, Prithvi, Vayu, &amp; Akash cosmic dimensions</p>
+            </div>
+
+            <div class="stat-dot-tile">
+              <div class="tile-dot-pip"></div>
+              <div class="tile-number-row">
+                <span class="tile-value" data-target="2">0</span>
+              </div>
+              <div class="tile-label">Festival Days</div>
+              <p class="tile-desc">Two full days of intense inter-collegiate innovation</p>
+            </div>
+
+            <div class="stat-dot-tile">
+              <div class="tile-dot-pip"></div>
+              <div class="tile-number-row">
+                <span class="tile-value" data-target="12500" data-prefix="₹" data-suffix="+">₹0</span>
+              </div>
+              <div class="tile-label">Total Prize Pool</div>
+              <p class="tile-desc">Verified cash awards &amp; research honors across all arenas</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. EVENTS SECTION (The Main Highlight of GANITH 2026) -->
+      <section class="section events-section" id="events">
+        <div class="container">
+          <div class="events-header-center">
+            <span class="section-tag-gold">Championship Arenas</span>
+            <h2 class="events-main-heading">8 Grand <span class="gold-highlight">Events</span></h2>
+            <p class="events-sub-heading">Explore. Compete. Conquer. The premier collegiate tournament of mathematics,
+              speed logic, strategy, and esports.</p>
+          </div>
+
+          <!-- 8 Event Cards Container rendered with 3D Hover Tilt -->
+          <div class="events-gallery-grid" id="eventsGrid">
+            <!-- Dynamically populated via events-data.js with Tilt wrappers -->
+          </div>
+        </div>
+      </section>
+
+
+
+      <!-- 6. VENUE SECTION -->
+      <section class="section venue-section" id="venue">
+        <div class="container">
+          <div class="section-tag">Campus Location</div>
+          <h2 class="section-title">Festival Venue</h2>
+          <p class="section-subtitle">
+            Pillai College of Arts, Commerce and Science (Autonomous), Dr. K. M. Vasudevan Pillai Campus, New Panvel.
+          </p>
+
+          <div class="venue-card glass-panel">
+            <div class="venue-info-grid">
+              <div class="venue-info-item">
+                <span class="venue-icon">🏛️</span>
+                <div>
+                  <h4>Institution</h4>
+                  <p>Pillai College of Arts, Commerce and Science (Autonomous)</p>
+                </div>
+              </div>
+              <div class="venue-info-item">
+                <span class="venue-icon">📍</span>
+                <div>
+                  <h4>Address</h4>
+                  <p>Dr. K. M. Vasudevan Pillai Campus, Sector 16, New Panvel, Navi Mumbai, Maharashtra 410206</p>
+                </div>
+              </div>
+              <div class="venue-info-item">
+                <span class="venue-icon">🚆</span>
+                <div>
+                  <h4>Transit Accessibility</h4>
+                  <p>5 minutes from Panvel Railway Station &amp; Panvel Bus Depot</p>
+                </div>
+              </div>
+              <div class="venue-info-item">
+                <span class="venue-icon">🏢</span>
+                <div>
+                  <h4>Key Arenas</h4>
+                  <p>Auditorium, Lab 6, Old Canteen, Classrooms (PCACS Campus) &amp; Online Arenas</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FREQUENTLY ASKED QUESTIONS (FAQ SECTION) -->
+      <section class="section faq-section" id="faq">
+        <div class="container">
+          <div class="faq-header-center">
+            <span class="section-tag-gold">Knowledge Base &amp; Inquiries</span>
+            <h2 class="faq-main-heading">Frequently Asked <span class="gold-highlight">Questions</span></h2>
+            <p class="faq-sub-heading">Find official information regarding GANITH 2026, The Elementals theme,
+              registrations, schedule, and participation guidelines.</p>
+          </div>
+
+          <!-- FAQ Search & Filter Bar -->
+          <div class="faq-search-wrapper">
+            <div class="faq-search-box">
+              <span class="faq-search-icon" aria-hidden="true">🔍</span>
+              <input type="text" id="faqSearchInput" class="faq-search-input"
+                placeholder="Search questions (e.g. registration, fees, chess, teams)..." autocomplete="off"
+                spellcheck="false">
+              <button id="faqSearchClear" class="faq-search-clear" aria-label="Clear FAQ search"
+                style="display: none;">✕</button>
+            </div>
+            <div class="faq-count-badge" id="faqCountBadge">Showing 15 of 15 questions</div>
+          </div>
+
+          <!-- FAQ Accordion List -->
+          <div class="faq-accordion-container" id="faqAccordion">
+
+            <!-- Question 1 -->
+            <div class="faq-item" data-keywords="what is ganith 2026 msa pcacs festival the elementals cosmic synthesis">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">01</span>
+                <span class="faq-question-text">What is GANITH 2026?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    <strong>GANITH 2026</strong> is the premier annual mathematics and technology fest hosted by the
+                    <strong>Mathematics and Statistics Association (MSA)</strong> of <strong>Pillai College of Arts,
+                      Commerce and Science (PCACS)</strong>, New Panvel. This year’s theme, <em>The Elementals: The Cosmic
+                      Synthesis</em>, unites the five natural elements—Agni (Fire), Jal (Water), Prithvi (Earth), Vayu
+                    (Air), and Akash (Space)—to showcase the profound harmony between mathematics, nature, competitive
+                    strategy, and technological innovation.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="faq-item"
+              data-keywords="who is organizing ganith 2026 msa mathematics statistics association pcacs pillai college">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">02</span>
+                <span class="faq-question-text">Who is organizing GANITH 2026?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    The festival is organized and presented by the student body and faculty coordinators of the
+                    <strong>Mathematics and Statistics Association (MSA)</strong> at <strong>Pillai College of Arts,
+                      Commerce and Science (Autonomous)</strong>, Dr. K. M. Vasudevan Pillai Campus, New Panvel.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="faq-item" data-keywords="when where take place date venue timing campus location panvel">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">03</span>
+                <span class="faq-question-text">When and where will GANITH 2026 take place?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    GANITH 2026 is an intense two-day fest on <strong>December 17 &amp; 18, 2026</strong>, hosted at the <strong>Dr. K. M. Vasudevan Pillai
+                      Campus</strong>, Sector 16, New Panvel, Navi Mumbai (410206)—conveniently located 5 minutes from
+                    Panvel Railway Station. Day 1 (Dec 17) features Orientation (11 AM, Auditorium), Elementals Treasure Hunt (11 AM–4
+                    PM, Old Canteen), and Seminar on Capital Markets (12 PM, Auditorium); Day 2 (Dec 18) events begin at 11:00 AM across Lab 6, Old Canteen, Classrooms, and Online.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="faq-item"
+              data-keywords="five elements the elementals agni jal prithvi vayu akash fire water earth air space meaning">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">04</span>
+                <span class="faq-question-text">What are the five forces of The Elementals?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    The Elementals represent the foundational forces of nature and festival dimensions:
+                  </p>
+                  <ul class="faq-bullets-list">
+                    <li><strong>Agni (Fire):</strong> Represents raw mental velocity, arithmetic blitz, and cognitive
+                      endurance (e.g., MathsSprint – Speed Blitz).</li>
+                    <li><strong>Jal (Water):</strong> Symbolizes fluidity, adaptive problem-solving, and continuous
+                      navigation.</li>
+                    <li><strong>Prithvi (Earth):</strong> Embodies grounded logic, spatial geometry, and classical board
+                      strategy (e.g., Chess – Grandmaster Arena).</li>
+                    <li><strong>Vayu (Air):</strong> Represents swift exploratory clues, movement, and analytical
+                      teamwork (e.g., Elementals Treasure Hunt).</li>
+                    <li><strong>Akash (Space):</strong> Signifies the boundless digital frontier, coding labyrinths, and
+                      esports supremacy (e.g., Escape the Matrix &amp; Stumble Guys).</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="faq-item"
+              data-keywords="how many events conducted 8 grand events championships competitions list spin wheel">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">05</span>
+                <span class="faq-question-text">How many events are being conducted?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    There are exactly <strong>8 official grand events</strong> conducted across the festival:
+                  </p>
+                  <ol class="faq-numbered-list">
+                    <li>Inauguration &amp; Orientation Ceremony</li>
+                    <li>Seminar on Capital Markets</li>
+                    <li>Elementals Treasure Hunt</li>
+                    <li>MathSprint – Think or Sink</li>
+                    <li>Chess Tournament</li>
+                    <li>Escape the Matrix</li>
+                    <li>Stumble Guys</li>
+                    <li>Spin &amp; Win</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="faq-item" data-keywords="how can i register google form registration link apply steps">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">06</span>
+                <span class="faq-question-text">How can I register for an event?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    Registration is centralized and effortless. Simply scroll to the <strong>Events Section</strong> and
+                    click the <strong>"Register ↗"</strong> button on your desired event card, or click
+                    <strong>"REGISTER HERE ↗"</strong> inside the event details popup modal. Each button directly opens
+                    the designated official Google Form for that competition in a new tab.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="faq-item" data-keywords="can i participate in multiple events overlap schedule clash rules">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">07</span>
+                <span class="faq-question-text">Can I participate in multiple events?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes! Participants are warmly encouraged to compete in multiple events, provided the specific event
+                    timings do not clash. We recommend checking the <strong>Event Schedule</strong> section to plan your
+                    Day 1 and Day 2 timeline.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="faq-item" data-keywords="are events individual team based squad solo duo participation format">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">08</span>
+                <span class="faq-question-text">Are the events individual or team-based?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    GANITH 2026 features both individual and team tournaments:
+                  </p>
+                  <ul class="faq-bullets-list">
+                    <li><strong>Individual:</strong> Chess Tournament, Spin &amp; Win, Seminar on Capital
+                      Markets, and Inauguration &amp; Orientation.</li>
+                    <li><strong>Team:</strong> MathSprint – Think or Sink, Elementals Treasure Hunt (Teams of 3–4
+                      members), and Escape the Matrix (Teams of 2–3 members).</li>
+                    <li><strong>Online Game:</strong> Stumble Guys (Individual online knockout lobby).</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="faq-item" data-keywords="what are registration fees cost payment price entry fee">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">09</span>
+                <span class="faq-question-text">What are the registration fees?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    The official registration fees for GANITH 2026 are:
+                  </p>
+                  <ul class="faq-bullets-list">
+                    <li><strong>Inauguration &amp; Orientation:</strong> FREE</li>
+                    <li><strong>Seminar on Capital Markets:</strong> FREE (Open Access)</li>
+                    <li><strong>Elementals Treasure Hunt:</strong> ₹200 per team (1st: ₹2,000 | 2nd: ₹1,000)</li>
+                    <li><strong>MathSprint – Think or Sink:</strong> ₹100 per person (1st: ₹1,000 | 2nd: ₹500)</li>
+                    <li><strong>Chess Tournament:</strong> ₹50 per person (1st Prize: ₹1,000)</li>
+                    <li><strong>Escape the Matrix:</strong> ₹200 per team (1st: ₹2,000 | 2nd: ₹1,000)</li>
+                    <li><strong>Spin &amp; Win:</strong> ₹50 (1st: ₹2,000 | 2nd: ₹1,000)</li>
+                    <li><strong>Stumble Guys (Online Game):</strong> ₹50 (Prize: ₹1,000)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="faq-item" data-keywords="which events are free zero cost no fee open access">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">10</span>
+                <span class="faq-question-text">Which events are free?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    The <strong>Inauguration &amp; Orientation Ceremony</strong> and <strong>Seminar on Capital
+                      Markets</strong> are completely <strong>FREE</strong>
+                    for all registered participants.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 11 -->
+            <div class="faq-item" data-keywords="team size requirements members per group squad rules">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">11</span>
+                <span class="faq-question-text">What are the team-size requirements?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    Team size criteria for multi-participant events are:
+                  </p>
+                  <ul class="faq-bullets-list">
+                    <li><strong>Elementals Treasure Hunt:</strong> Exactly 3 to 4 participants per team.</li>
+                    <li><strong>Escape the Matrix:</strong> Exactly 2 to 3 participants per team.</li>
+                    <li><strong>Stumble Guys:</strong> Individual entry (all players must bring their own mobile devices
+                      with Stumble Guys pre-installed and updated).</li>
+                    <li><strong>All other individual competitions:</strong> 1 participant.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 12 -->
+            <div class="faq-item" data-keywords="where event schedule timeline day 1 day 2 timings hours">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">12</span>
+                <span class="faq-question-text">Where can I find the event schedule?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    The complete schedule is available in the <strong>Event Schedule section</strong> on this website.
+                    You can toggle between <strong>Day 1</strong> and <strong>Day 2</strong>, and horizontally scroll or
+                    drag across the interactive timeline to view exact timings, venues, and activity descriptions.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 13 -->
+            <div class="faq-item" data-keywords="where will events take place room lab auditorium hall locations">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">13</span>
+                <span class="faq-question-text">Where will the events take place?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    All on-campus events take place at <strong>Dr. K. M. Vasudevan Pillai Campus (PCACS), New
+                      Panvel</strong> across the Auditorium, Lab 6, Old Canteen, and Classrooms (with Stumble Guys hosted Online).
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 14 -->
+            <div class="faq-item" data-keywords="how can i contact organizers email phone msa desk queries">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">14</span>
+                <span class="faq-question-text">How can I contact the organizers?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    You can contact the Mathematics and Statistics Association directly by calling
+                    <strong>Karan</strong> at <a href="tel:+918591154197" class="faq-mail-link">+91 85911 54197</a>,
+                    or visit the MSA Festival Desk at the PCACS campus in New Panvel during fest hours.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question 15 -->
+            <div class="faq-item"
+              data-keywords="where event specific rules instructions guidelines details round modal">
+              <button class="faq-accordion-header" aria-expanded="false">
+                <span class="faq-number-tag">15</span>
+                <span class="faq-question-text">Where can I find event-specific rules and instructions?</span>
+                <span class="faq-icon-rotator">+</span>
+              </button>
+              <div class="faq-accordion-body">
+                <div class="faq-answer-inner">
+                  <p>
+                    Every event card has a <strong>"View Details →"</strong> button. Clicking it opens a comprehensive
+                    modal dialog displaying the event’s overview, prize breakdown, round formats, eligibility criteria,
+                    and technical guidelines.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. FOOTER (Panel 7 Exact Match) -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-reference-grid">
+          <div class="footer-col-brand">
+            <div class="footer-brand-header">
+              <img src="assets/images/msa_logo.jpg" alt="MSA PCACS Logo" class="brand-logo-img">
+              <img src="assets/images/ganith_logo.webp" alt="GANITH 2K26 Logo" class="brand-ganith-logo-img">
+              <div class="brand-text-col">
+                <span class="brand-title-gold">GANITH 2026</span>
+                <span class="brand-panchtatva-sub">THE ELEMENTALS</span>
+              </div>
+            </div>
+            <p class="footer-byline-text">
+              A Mathematics &amp; Technology Fest by MSA, PCACS
+            </p>
+          </div>
+
+          <div class="footer-col-divider"></div>
+
+          <div class="footer-col-links">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#stats">Stats</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#schedule">Schedule</a></li>
+              <li><a href="#venue">Venue</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col-contact">
+            <h5>Contact</h5>
+            <div class="footer-info-row">
+              <span class="icon">📞</span>
+              <a href="tel:+918591154197">Karan: +91 85911 54197</a>
+            </div>
+          </div>
+
+          <div class="footer-col-connect">
+            <h5 class="connect-heading">CONNECT</h5>
+            <p class="connect-address">
+              Mathematics &amp; Statistics, Pillai College of Arts, Commerce and Science (PCACS) Campus,
+              Dr. K. M. Vasudevan Pillai Campus, New Panvel.
+            </p>
+            <a href="https://maps.google.com/?q=Pillai+College+of+Arts+Commerce+and+Science+New+Panvel" target="_blank"
+              rel="noopener" class="connect-map-link">
+              <svg class="map-pin-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>View on Google Maps</span>
+            </a>
+            <div class="connect-social-row">
+              <a href="https://www.instagram.com/msa_pcacs/" target="_blank" rel="noopener" class="social-circle-btn"
+                aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/school/pillai-college-of-arts-commerce-and-science/" target="_blank"
+                rel="noopener" class="social-circle-btn" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <div>© 2026 GANITH. All rights reserved. &nbsp;|&nbsp; Organized by Mathematics and Statistics Association
+            (MSA), PCACS</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================================
+       EVENT DETAIL MODAL DIALOG
+       ========================================================================= -->
+  <div class="modal-backdrop" id="eventModalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close details">✕</button>
+
+      <div class="modal-banner">
+        <img id="modalBannerImg" src="assets/images/event_treasure.jpg" alt="Event Banner">
+        <div class="modal-banner-gradient"></div>
+      </div>
+
+      <div class="modal-body">
+        <div id="modalCategory" class="event-category-label">Campus Exploration &amp; Logic</div>
+        <h3 id="modalTitle" class="modal-event-title">Event Title</h3>
+        <p id="modalTagline" class="modal-event-tagline">Event Tagline</p>
+
+        <!-- Key Specs Grid -->
+        <div class="modal-specs-grid">
+          <div class="modal-spec-item">
+            <span class="modal-spec-label">Day &amp; Time</span>
+            <span id="modalSpecTime" class="modal-spec-val">Day 1 • 2:00 PM</span>
+          </div>
+          <div class="modal-spec-item">
+            <span class="modal-spec-label">Venue</span>
+            <span id="modalSpecVenue" class="modal-spec-val">Campus Quadrangle</span>
+          </div>
+          <div class="modal-spec-item">
+            <span class="modal-spec-label">Participation</span>
+            <span id="modalSpecTeam" class="modal-spec-val">Team (3–4)</span>
+          </div>
+          <div class="modal-spec-item">
+            <span class="modal-spec-label">Prize Pool</span>
+            <span id="modalSpecPrize" class="modal-spec-val" style="color: #fbbf24;">₹10,000</span>
+          </div>
+          <div class="modal-spec-item">
+            <span class="modal-spec-label">Registration Fee</span>
+            <span id="modalSpecFee" class="modal-spec-val">₹150</span>
+          </div>
+          <div class="modal-spec-item">
+            <span class="modal-spec-label">Elemental Affinity</span>
+            <span id="modalSpecElement" class="modal-spec-val">Earth &amp; Air</span>
+          </div>
+        </div>
+
+        <h4 class="modal-section-h4">Overview</h4>
+        <p id="modalDesc" style="color: var(--text-muted); line-height: 1.6; margin-bottom: 1.5rem;">
+          Event description...
+        </p>
+
+        <h4 class="modal-section-h4">Rules &amp; Guidelines</h4>
+        <ul id="modalRulesList" class="modal-rules-list">
+          <!-- Populated dynamically -->
+        </ul>
+
+        <div class="modal-footer-actions">
+          <button class="btn-secondary" id="modalDismissBtn">Close</button>
+          <button class="btn-primary" id="modalRegisterBtn">
+            <span>REGISTER HERE</span>
+            <span>↗</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: INTERACTIVE 3D ELEMENT EXPERIENCE MODAL -->
+  <div class="element-3d-modal-backdrop" id="element3dModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="element-3d-modal-container">
+      <div class="element-3d-modal-header">
+        <div class="element-3d-title-group">
+          <span class="element-3d-badge" id="modalElementBadge">SPACE</span>
+          <h3 class="element-3d-name" id="modalElementName">Space <span class="sanskrit-title"
+              id="modalElementSanskrit">आकाश</span></h3>
+          <p class="element-3d-subtitle" id="modalElementDesc">The boundless cosmic void holding galaxies, stars, and
+            celestial harmony.</p>
+        </div>
+        <button class="element-3d-close-btn" id="modalElementCloseBtn" aria-label="Close 3D Experience">✕</button>
+      </div>
+
+      <!-- 3D Canvas Container -->
+      <div class="element-3d-canvas-wrap" id="modal3dCanvasContainer">
+        <canvas id="element-3d-canvas"></canvas>
+        <div class="canvas-interaction-hint">
+          <span>Drag to rotate • Real-time Three.js physical simulation</span>
+        </div>
+      </div>
+
+      <!-- Footer Controls & Meta -->
+      <div class="element-3d-modal-footer">
+        <div class="element-3d-pills-row" id="modalElementSwitchers">
+          <button class="elem-switch-btn" data-elem="akash">Space (Akash)</button>
+          <button class="elem-switch-btn" data-elem="vayu">Air (Vayu)</button>
+          <button class="elem-switch-btn" data-elem="agni">Fire (Agni)</button>
+          <button class="elem-switch-btn" data-elem="jal">Water (Jal)</button>
+          <button class="elem-switch-btn" data-elem="prithvi">Earth (Prithvi)</button>
+        </div>
+        <button class="btn-element-dismiss" id="modalElementDismissBtn">Back to Elements</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-notice" id="toastNotice">
+    <span id="toastIcon" style="font-size: 1.3rem;">ℹ️</span>
+    <span id="toastMessage">Notification message</span>
+  </div>
+
+  <!-- Vendor & Application Scripts -->
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/events-data.js"></script>
+  <script type="module" src="js/panchtatva-3d.js"></script>
+  <script src="js/panchtatva-stars.js"></script>
+  <script type="module" src="js/panchtatva-modal-3d.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
