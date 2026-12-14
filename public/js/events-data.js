@@ -132,7 +132,7 @@ window.GANITH_EVENTS = [
     teamSize: "Team entry",
     prize: "1st: ₹1,000 | 2nd: ₹500",
     prizeAmount: 1500,
-    fee: "₹100/person",
+    fee: "₹100/team",
     paymentStatus: "PAID",
     elements: ["agni"],
     primaryElement: "agni",
@@ -141,7 +141,7 @@ window.GANITH_EVENTS = [
     image: "assets/images/event_maths.jpg",
     description: "A fast-paced mathematical competition that challenges teams to solve problems under time pressure. Test calculation speed, accuracy, logical thinking and collaborative problem-solving ability.",
     detailedRules: [
-      "Entry fee: ₹100 per person (₹100 PP) across all collegiate institutions.",
+      "Entry fee: ₹100 per team across all collegiate institutions.",
       "Round 1: Rapid-fire arithmetic and series deduction (30 questions, 15 minutes).",
       "Round 2: Elimination speed sprint – sudden death mental math matrix.",
       "Round 3: Grand Finale blitz board challenge with 1st Prize ₹1,000 & 2nd Prize ₹500.",
