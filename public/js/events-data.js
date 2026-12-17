@@ -89,11 +89,15 @@ window.GANITH_EVENTS = [
     day: "Day 1 • Dec 17",
     dayNumber: 1,
     time: "11:00 AM - 4:00 PM",
-    venue: "To Be Announced",
+    venue: "Old Canteen",
     participation: "Team (3–4 participants)",
     participationType: "Team",
     teamSize: "3–4 participants",
-    prize: "1st: ₹2,000 | 2nd: ₹1,000",
+    prize: "1st: UPTO ₹2,000 | 2nd: UPTO ₹1,000",
+    prizeTiers: [
+      { rank: "1st", amount: "₹2,000" },
+      { rank: "2nd", amount: "₹1,000" }
+    ],
     prizeAmount: 3000,
     fee: "₹200/team",
     paymentStatus: "PAID",
@@ -104,11 +108,11 @@ window.GANITH_EVENTS = [
     image: "assets/images/event_treasure.jpg",
     description: "A thrilling campus exploration challenge where teams follow clues, solve mathematical puzzles and uncover hidden connections. Participants must use logical reasoning, observation, mathematical thinking and teamwork to progress through the challenge.",
     detailedRules: [
-      "Entry fee: ₹200 per team for teams of 3 to 4 participants.",
+      "Entry fee: ₹200 per team for teams of 3 to 4 participants (reporting at Old Canteen).",
       "Clues are spread across designated zones at the PCACS Campus.",
       "Each clue unlocks a mathematical cipher leading to the next coordinate waypoint.",
       "Any tampering with campus fixtures or unauthorized assistance results in immediate disqualification.",
-      "Fastest teams claim 1st Prize ₹2,000 and 2nd Prize ₹1,000.",
+      "Fastest teams claim 1st Prize UPTO ₹2,000 and 2nd Prize UPTO ₹1,000.",
       "Event Coordinators: Kartik (+91 84510 30022) & Tanvi (+91 99202 83711)."
     ],
     highlights: [
@@ -130,8 +134,11 @@ window.GANITH_EVENTS = [
     participation: "Team",
     participationType: "Team",
     teamSize: "Team entry",
-    prize: "1st: ₹1,000 | 2nd: ₹500",
-    prizeAmount: 1500,
+    prize: "UPTO ₹1,000",
+    prizeTiers: [
+      { amount: "₹1,000" }
+    ],
+    prizeAmount: 1000,
     fee: "₹100/team",
     paymentStatus: "PAID",
     elements: ["agni"],
@@ -144,7 +151,7 @@ window.GANITH_EVENTS = [
       "Entry fee: ₹100 per team across all collegiate institutions.",
       "Round 1: Rapid-fire arithmetic and series deduction (30 questions, 15 minutes).",
       "Round 2: Elimination speed sprint – sudden death mental math matrix.",
-      "Round 3: Grand Finale blitz board challenge with 1st Prize ₹1,000 & 2nd Prize ₹500.",
+      "Round 3: Grand Finale blitz board challenge with UPTO ₹1,000 prize.",
       "Calculators or external computing devices are strictly prohibited.",
       "Event Coordinators: Chinmayi (+91 96536 69944), Anusha (+91 98928 91290) & Harsha (+91 91460 45435)."
     ],
@@ -163,13 +170,16 @@ window.GANITH_EVENTS = [
     day: "Day 2 • Dec 18",
     dayNumber: 2,
     time: "11:00 AM onwards",
-    venue: "To Be Announced",
+    venue: "Lab 6",
     participation: "Individual (Swiss Blitz)",
     participationType: "Individual",
     teamSize: "1 participant",
     format: "Swiss Blitz (3 min + 2 sec increment)",
     maxParticipants: 64,
-    prize: "1st Prize: ₹1,000",
+    prize: "1st Prize: UPTO ₹1,000",
+    prizeTiers: [
+      { rank: "1st Prize", amount: "₹1,000" }
+    ],
     prizeAmount: 1000,
     fee: "₹50/person",
     paymentStatus: "PAID",
@@ -180,9 +190,9 @@ window.GANITH_EVENTS = [
     image: "assets/images/event_chess.jpg",
     description: "A competitive chess arena where players face strategic challenges in a fast-paced blitz format. Participants must demonstrate tactical awareness, strategic planning, concentration and decision-making.",
     detailedRules: [
-      "Format: FIDE-compliant Swiss System blitz tournament (Entry fee: ₹50 per person).",
+      "Format: FIDE-compliant Swiss System blitz tournament (Entry fee: ₹50 per person) at Lab 6.",
       "Time Control: 3 minutes + 2 seconds Fischer increment per move.",
-      "1st Prize winner claims ₹1,000 cash award and Grandmaster Arena honors.",
+      "1st Prize winner claims UPTO ₹1,000 cash award and Grandmaster Arena honors.",
       "Standard FIDE tie-break systems (Buchholz & Sonneborn-Berger) apply.",
       "Event Coordinators: Snigdha (+91 98679 04107) & Tanvi (+91 99202 83711)."
     ],
@@ -206,7 +216,11 @@ window.GANITH_EVENTS = [
     participationType: "Team",
     teamSize: "2–3 participants",
     duration: "45 minutes",
-    prize: "1st: ₹2,000 | 2nd: ₹1,000",
+    prize: "1st: UPTO ₹2,000 | 2nd: UPTO ₹1,000",
+    prizeTiers: [
+      { rank: "1st", amount: "₹2,000" },
+      { rank: "2nd", amount: "₹1,000" }
+    ],
     prizeAmount: 3000,
     fee: "₹200/team",
     paymentStatus: "PAID",
@@ -221,7 +235,7 @@ window.GANITH_EVENTS = [
       "Chamber countdown timer starts at exactly 45:00 minutes.",
       "Puzzles involve binary decoders, laser grid mathematics, and topological locks.",
       "Each incorrect master override attempt deducts 2 minutes from team timer.",
-      "Fastest completions claim 1st Prize ₹2,000 and 2nd Prize ₹1,000.",
+      "Fastest completions claim 1st Prize UPTO ₹2,000 and 2nd Prize UPTO ₹1,000.",
       "Event Coordinators: Sacchi (+91 97696 16849) & Aditya (+91 99871 04755)."
     ],
     highlights: [
@@ -243,7 +257,10 @@ window.GANITH_EVENTS = [
     participation: "Individual (Online Custom Lobby)",
     participationType: "Individual",
     teamSize: "1 participant",
-    prize: "₹1,000",
+    prize: "UPTO ₹1,000",
+    prizeTiers: [
+      { amount: "₹1,000" }
+    ],
     prizeAmount: 1000,
     fee: "₹50",
     paymentStatus: "PAID",
@@ -257,13 +274,13 @@ window.GANITH_EVENTS = [
       "Online gaming tournament entry fee: ₹50 per participant (Held Online from 4:00 PM onwards).",
       "Custom tournament lobbies featuring multi-round obstacle races and elimination survival maps.",
       "Players must have Stumble Guys pre-installed and updated on their mobile devices.",
-      "The Grand Finale lobby champion claims the ₹1,000 cash prize.",
+      "The Grand Finale lobby champion claims the UPTO ₹1,000 cash prize.",
       "Emulators, hacks, or unauthorized third-party mods are strictly banned."
     ],
     highlights: [
       "32-player custom knockout lobbies",
       "Fast obstacle & survival finale rounds",
-      "₹1,000 championship cash prize"
+      "UPTO ₹1,000 championship cash prize"
     ]
   },
   {
@@ -275,12 +292,15 @@ window.GANITH_EVENTS = [
     day: "Day 2 • Dec 18",
     dayNumber: 2,
     time: "11:00 AM - 4:00 PM",
-    venue: "To Be Announced",
+    venue: "Old Canteen",
     participation: "Individual",
     participationType: "Individual",
     teamSize: "1 participant",
-    prize: "1st: ₹2,000 | 2nd: ₹1,000",
-    prizeAmount: 3000,
+    prize: "UPTO ₹1,000",
+    prizeTiers: [
+      { amount: "₹1,000" }
+    ],
+    prizeAmount: 1000,
     fee: "₹50",
     paymentStatus: "PAID",
     elements: ["agni", "jal", "vayu"],
@@ -288,18 +308,18 @@ window.GANITH_EVENTS = [
     badgeColor: "var(--color-gold)",
     accentGlow: "rgba(245, 158, 11, 0.4)",
     image: "assets/images/event_spin.jpg",
-    description: "An exhilarating interactive game combining mathematical probability, rapid mental challenges, and instant fortunes! Spin the grand Elementals Wheel, unlock multiplier categories, solve the mystery equation, and compete for top cash prizes.",
+    description: "An exhilarating interactive game combining mathematical probability, rapid mental challenges, and instant fortunes! Spin the grand Elementals Wheel at Old Canteen, unlock multiplier categories, solve the mystery equation, and compete for top cash prizes.",
     detailedRules: [
-      "Open to all registered individual festival participants (Entry fee: ₹50).",
+      "Open to all registered individual festival participants (Entry fee: ₹50) at Old Canteen.",
       "Each player gets a spin on the calibrated 8-segment Elementals wheel of fortune.",
       "Landing on a sector reveals a rapid mathematical riddle, logic teaser, or jackpot multiplier.",
       "Solve the puzzle within 60 seconds to claim points and advance.",
-      "Top scorers win 1st Prize ₹2,000 and 2nd Prize ₹1,000.",
+      "Top scorer wins UPTO ₹1,000 cash prize.",
       "Event Coordinators: Aryaditya (+91 96193 27646) & Rameen (+91 99203 90323)."
     ],
     highlights: [
       "Real-time spinning fortune wheel",
-      "₹2,000 1st & ₹1,000 2nd cash prizes",
+      "UPTO ₹1,000 cash prize",
       "Fast 60-second probability & logic showdown"
     ]
   }
@@ -308,14 +328,14 @@ window.GANITH_EVENTS = [
 window.GANITH_SCHEDULE = {
   day1: [
     { time: "11:00 AM - 12:00 PM", title: "Inauguration & Orientation", venue: "Auditorium", element: "akash", id: "inauguration", desc: "Ceremonial launch of GANITH 2026, dignitary address & The Elementals unveiling." },
-    { time: "11:00 AM - 4:00 PM", title: "Elementals Treasure Hunt", venue: "To Be Announced", element: "earth", id: "treasure-hunt", desc: "Campus exploration and multi-dimensional cryptographic hunt." },
+    { time: "11:00 AM - 4:00 PM", title: "Elementals Treasure Hunt", venue: "Old Canteen", element: "earth", id: "treasure-hunt", desc: "Campus exploration and multi-dimensional cryptographic hunt." },
     { time: "12:00 PM - 2:00 PM", title: "Seminar on Capital Markets", venue: "Auditorium", element: "akash", id: "national-seminar", desc: "Speaker Ashwin Ambalathara: 'From Trading Screens to Surveillance Systems'." }
   ],
   day2: [
-    { time: "11:00 AM onwards", title: "Chess Tournament", venue: "To Be Announced", element: "earth", id: "chess-arena", desc: "Swiss Blitz championship (3m + 2s Fischer increment)." },
+    { time: "11:00 AM onwards", title: "Chess Tournament", venue: "Lab 6", element: "earth", id: "chess-arena", desc: "Swiss Blitz championship (3m + 2s Fischer increment)." },
     { time: "11:00 AM - 4:00 PM", title: "MathSprint – Think or Sink", venue: "To Be Announced", element: "agni", id: "maths-sprint", desc: "Rapid-fire mathematical problem-solving under extreme time pressure." },
     { time: "11:00 AM - 4:00 PM", title: "Escape the Matrix", venue: "Class Room", element: "akash", id: "escape-matrix", desc: "45-minute futuristic logic escape-room challenge." },
-    { time: "11:00 AM - 4:00 PM", title: "Spin & Win", venue: "To Be Announced", element: "vayu", id: "spin-the-wheel", desc: "Interactive probability challenge, instant fortune wheel, and top cash rewards." },
+    { time: "11:00 AM - 4:00 PM", title: "Spin & Win", venue: "Old Canteen", element: "vayu", id: "spin-the-wheel", desc: "Interactive probability challenge, instant fortune wheel, and top cash rewards." },
     { time: "4:00 PM onwards", title: "Stumble Guys", venue: "Online", element: "agni", id: "stumble-guys", desc: "High-energy online obstacle knockout tournament." }
   ]
 };

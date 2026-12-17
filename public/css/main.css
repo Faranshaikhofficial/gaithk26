@@ -1094,6 +1094,36 @@ body {
   color: #fbbf24;
 }
 
+.prize-tiers-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.95rem;
+  margin-top: 2px;
+}
+
+.prize-tier-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.15;
+}
+
+.prize-upto-label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fde68a;
+  opacity: 0.95;
+  margin-bottom: 1px;
+}
+
+.prize-amount-val {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #fbbf24;
+}
+
 .meta-data.status.badge-free {
   color: #34d399;
 }

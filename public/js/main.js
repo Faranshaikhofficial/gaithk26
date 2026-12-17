@@ -204,6 +204,19 @@ function initStatsCountUp() {
    - Dual buttons: "View Details" and "Register"
    - 3D Hover Tilt card effect with specular reflection
    ========================================================================= */
+function renderPrizeMarkup(evt) {
+  if (!evt.prizeTiers || !evt.prizeTiers.length) {
+    return evt.prize;
+  }
+  const chips = evt.prizeTiers.map((tier) => `
+    <span class="prize-tier-chip">
+      <span class="prize-upto-label">${tier.rank ? `${tier.rank} • UPTO` : 'UPTO'}</span>
+      <span class="prize-amount-val">${tier.amount}</span>
+    </span>
+  `).join('');
+  return `<span class="prize-tiers-row">${chips}</span>`;
+}
+
 function initEventsGrid() {
   const grid = document.getElementById('eventsGrid');
   const events = window.GANITH_EVENTS || [];
@@ -268,7 +281,7 @@ function initEventsGrid() {
             <span class="meta-icon">🏆</span>
             <div class="meta-info">
               <span class="meta-title">Prize</span>
-              <span class="meta-data gold">${evt.prize}</span>
+              <span class="meta-data gold">${renderPrizeMarkup(evt)}</span>
             </div>
           </div>
 
@@ -649,7 +662,7 @@ function openEventModal(eventId) {
   if (teamEl) teamEl.textContent = evt.teamSize || evt.participation;
   
   const prizeEl = document.getElementById('modalSpecPrize');
-  if (prizeEl) prizeEl.textContent = evt.prize;
+  if (prizeEl) prizeEl.innerHTML = renderPrizeMarkup(evt);
   
   const feeEl = document.getElementById('modalSpecFee');
   if (feeEl) feeEl.textContent = `${evt.fee} (${evt.paymentStatus})`;
